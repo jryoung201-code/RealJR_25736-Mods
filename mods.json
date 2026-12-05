@@ -6,8 +6,8 @@
       "description": "Create and share custom capes, view your Real Tokens balance, and manage friend requests in the Social tab. Install only one compatible build per Minecraft instance; do not install alongside Cape Workshop.",
       "loader": "Fabric",
       "minecraftVersion": "1.21.11",
-      "version": "1.2.15",
-      "downloadUrl": "./updates/real-client-1.2.15-mc1.21.11.jar",
+      "version": "1.2.16",
+      "downloadUrl": "./updates/real-client-1.2.16-mc1.21.11.jar",
       "autoPay": false,
       "requirements": [
         "Fabric Loader 0.18.4 or later",
