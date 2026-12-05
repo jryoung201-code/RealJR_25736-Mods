@@ -18,8 +18,8 @@
       "releases": [
         {
           "minecraftVersion": "1.21.11",
-          "version": "1.2.15",
-          "downloadUrl": "./updates/real-client-1.2.15-mc1.21.11.jar",
+          "version": "1.2.16",
+          "downloadUrl": "./updates/real-client-1.2.16-mc1.21.11.jar",
           "requirements": [
             "Fabric Loader 0.18.4 or later",
             "Fabric API for Minecraft 1.21.11",
